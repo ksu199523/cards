@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Lato-Bold";
+  src: url('../assets/fonts/Lato-Bold.woff2') format("woff2"),
+    url('../assets/fonts/Lato-Bold.woff') format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "Lato-Regular";
+  src: url("../assets/fonts/Lato-Regular.woff2") format("woff2"),
+    url("../assets/fonts/Lato-Regular.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "RedHatDisplay";
+  src: url("../assets/fonts/RedHatDisplay.woff2") format("woff2"),
+    url("../assets/fonts/RedHatDisplay.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+}
